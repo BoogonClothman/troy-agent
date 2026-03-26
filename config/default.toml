@@ -1,0 +1,24 @@
+[llm]
+provider = "openai_compat"
+base_url = "https://open.bigmodel.cn/api/paas/v4/"
+api_key = ""
+model = "glm-4-flash"
+temperature = 0.7
+max_tokens = 4096
+max_tool_rounds = 10
+
+[llm.rate_limit]
+requests_per_minute = 30
+tokens_per_minute = 100000
+
+[security]
+auto_approve_level = "LOW"
+
+[ui]
+theme = "dark"
+language = "zh-CN"
+show_tool_details = true
+
+[logging]
+level = "INFO"
+file = "logs/troy.log"

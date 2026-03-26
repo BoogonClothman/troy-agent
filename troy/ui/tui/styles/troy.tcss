@@ -1,0 +1,63 @@
+/* Troy Agent TUI Theme */
+
+Screen {
+    background: $surface;
+}
+
+/* Chat Panel */
+#chat-panel {
+    height: 1fr;
+    border: round $primary;
+    padding: 0 1;
+    margin: 0 1;
+}
+
+ChatMessage {
+    margin: 0 0 1 0;
+    height: auto;
+}
+
+.message-content {
+    height: auto;
+}
+
+.user {
+    color: $text;
+}
+
+.assistant {
+    color: $success;
+}
+
+.tool_call {
+    color: $warning;
+    text-style: italic;
+}
+
+.tool_result_ok {
+    color: $success;
+}
+
+.tool_result_fail {
+    color: $error;
+}
+
+.error {
+    color: $error;
+    text-style: bold;
+}
+
+/* Status Bar */
+#status-bar {
+    dock: bottom;
+    height: 1;
+    padding: 0 1;
+    margin: 0 1;
+    background: $primary-background;
+}
+
+/* Input */
+#user-input {
+    dock: bottom;
+    margin: 0 1 1 1;
+}

@@ -1,0 +1,15 @@
+# Custom risk level overrides
+# Format: "tool_name" = "RISK_LEVEL"
+# Valid levels: LOW, MEDIUM, HIGH, CRITICAL
+
+[overrides]
+# Example: promote clipboard write to medium risk
+# "clipboard.write_clipboard" = "MEDIUM"
+
+[dangerous_paths]
+# File operations targeting these patterns are automatically promoted to CRITICAL
+patterns = [
+    "C:\\Windows\\**",
+    "C:\\Program Files\\**",
+    "C:\\Program Files (x86)\\**",
+]
